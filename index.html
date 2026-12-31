@@ -17,7 +17,7 @@ content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 
 <meta name="apple-mobile-web-app-status-bar-style"
-content="black-translucent">
+content="default">
 
 <meta name="apple-mobile-web-app-title" content="My App">
 
@@ -43,14 +43,14 @@ content="black-translucent">
   <section class="hero">
 <div class="photo">
 <img
-src="IMG_4197%20(1).png"
+src="IMG_4197%20(1).jpeg"
 alt="Φωτογραφία"
 >
 </div>
 
     <div class="intro">
       <small>Αριθμός Ταυτότητας</small>
-      <h2>ΑΟ4994328</h2>
+      <h2>ΑΟ49944328</h2>
       <small>ΗΜ. ΕΚΔΟΣΗΣ</small>
       <h3>17/07/2026</h3>
     </div>
@@ -84,7 +84,7 @@ alt="Φωτογραφία"
     
   
     
-    <div class="action">
+    <div class="action" onclick="showQR()" style="cursor:pointer;">
 <svg viewBox="0 0 40 40">
 <path d="M3 3h12v12H3z M25 3h12v12H25z M3 25h12v12H3z" fill="none" stroke="currentColor" stroke-width="3"/>
 <path d="M7 7h4v4H7z M29 7h4v4h-4z M7 29h4v4H7z M23 23h5v5h-5z M32 24h5v5h-5z M24 33h4v4h-4z" fill="currentColor"/>
@@ -93,7 +93,7 @@ alt="Φωτογραφία"
 </div>
 
    
-    <div class="action">
+    <div class="action" onclick="showQR()" style="cursor:pointer;">
 <svg viewBox="0 0 40 40">
 <path d="M4 13V4h9 M27 4h9v9 M36 27v9h-9 M13 36H4v-9" fill="none" stroke="currentColor" stroke-width="2.5"/>
 <path d="M11 11h7v7h-7z M25 11h5v5h-5z M11 25h7v7h-7z M23 23h5v5h-5z" fill="none" stroke="currentColor" stroke-width="2"/>
@@ -150,21 +150,21 @@ alt="Φωτογραφία"
 
     <div class="field">
       <label>ΤΟΠΟΣ ΓΕΝΝΗΣΗΣ (PLACE OF BIRTH)</label>
-      <h3> ΠΑΤΡΑ</h3>
+      <h3>ΠΑΤΡΑ</h3>
     </div>
     
     <div class="field">
       <label>ΑΡΧΗ ΕΚΔΟΣΗΣ (ISSUANCE OFFICE)</label>
-      <h3>Τ.Α. ΝΕΑΠΟΛΗΣ-ΣΥΚΕΩΝ</h3>
+      <h3>Α.Τ. ΝΕΑΠΟΛΗΣ-ΣΥΚΕΩΝ</h3>
     </div>
 
     
 
-    <div id="qr" hidden>
-      <h3>Δοκιμαστικό QR</h3>
-      <div class="fakeqr">▦ ▤ ▦<br>▤ ▦ ▤<br>▦ ▤ ▦</div>
-      <button onclick="hideQR()">Κλείσιμο</button>
-    </div>
+    <div id="qr" hidden onclick="hideQR()">
+<div class="qr-window" onclick="event.stopPropagation()">
+<img src="qr-code.jpeg" alt="Δοκιμαστικό QR">
+</div>
+</div>
   </main>
 
 
